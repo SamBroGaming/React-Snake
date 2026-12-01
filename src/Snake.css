@@ -1,0 +1,35 @@
+
+.snake-game {
+    text-align: center;
+    font-family: monospace;
+}
+
+.snake-board {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    border: 2px solid black;
+}
+
+.cell {
+    background-color: #eeeeee;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+}
+
+.snake-cell {
+    background-color: green;
+}
+
+.food-cell {
+    background-color: red;
+}
+
+.snake-game button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    cursor: pointer;
+}
